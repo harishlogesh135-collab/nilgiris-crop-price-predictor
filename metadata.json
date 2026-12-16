@@ -1,0 +1,6 @@
+{
+  "name": "Nilgiris Crop Price Predictor",
+  "description": "Empowering Farmers with Smart Price Predictions — authentication and grower portal for the agricultural community of The Nilgiris, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
